@@ -1,3 +1,8 @@
+
+* {
+    box-sizing: border-box;
+}
+
 body{
     margin: 0;
     font-family:Quicksand;
@@ -51,4 +56,11 @@ legend{
     font-size: 1.5rem;
     padding-left: 1rem;
     width: 100%;
+}
+input[type="text"], input[type="email"], textarea, select {
+    width: 100%;
+    border: 1px solid #ced4da;
+    border-radius: .25rem;
+    margin: 0rem 0rem 1rem 0rem;
+    padding: .75rem;
 }
